@@ -117,8 +117,7 @@ shopt -s expand_aliases
 shopt -s histappend
 
 alias open='xdg-open'
-alias vim='gvim -v'
-alias vi='gvim -v'
+alias vim='nvim'
 
 #
 # # ex - archive extractor
