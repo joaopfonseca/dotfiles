@@ -18,10 +18,10 @@ map("n", "gT", "<cmd>bprevious<CR>", { desc = "Previous buffer" })
 -- Unset floating terminal with Alt + i
 vim.keymap.del({ "n", "t" }, "<A-i>")
 
--- Alt + i: Open floating terminal with Copilot CLI
-map({ "n", "t" }, "<A-i>", function()
-  require("nvchad.term").toggle { pos = "float", id = "copilotTerm", cmd = "copilot" }
-end, { desc = "terminal toggle floating copilot" })
+-- Alt + i: Open floating terminal
+map({ "n", "t" }, "<A-p>", function()
+  require("nvchad.term").toggle { pos = "float", id = "copilotTerm", cmd = "" }
+end, { desc = "terminal toggle floating" })
 
 -- Remap floating terminal (Alt + t)
 -- NOTE: horizontal terminal is Alt + h
