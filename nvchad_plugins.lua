@@ -1,5 +1,12 @@
 return {
   {
+    "ethanholz/nvim-lastplace",
+    event = "BufReadPre",
+    config = function()
+      require("nvim-lastplace").setup()
+    end,
+  },
+  {
     "stevearc/conform.nvim",
     -- event = 'BufWritePre', -- uncomment for format on save
     opts = require "configs.conform",
