@@ -1,0 +1,64 @@
+# Shell and CLI
+zsh
+tmux
+neovim
+git
+gh
+gcc
+make
+curl
+unzip
+ripgrep
+fd-find
+htop
+nvtop
+uv
+pnpm
+podman
+pandoc-cli
+python3-idle
+
+# Desktop
+code
+claude-desktop-unofficial
+tailscale
+rpi-imager
+qalculate
+evolution
+evolution-ews
+gnome-tweaks
+gnome-console
+gnome-shell-extension-shatter-shell
+pop-launcher
+libappindicator-gtk3
+adw-gtk3-theme
+
+# Intel GPU compute
+intel-compute-runtime
+oneapi-level-zero
+
+# Fonts (cabextract and xorg-x11-font-utils are for the MS core fonts)
+cabextract
+xorg-x11-font-utils
+mscore-fonts
+
+# LaTeX
+texlive
+latexmk
+texlive-arydshln
+texlive-biblatex
+texlive-biblatex-ieee
+texlive-cleveref
+texlive-courier
+texlive-ebgaramond
+texlive-helvetic
+texlive-makecell
+texlive-multirow
+texlive-newtx
+texlive-soul
+texlive-tcolorbox
+texlive-tex-gyre
+texlive-tex-gyre-math
+texlive-times
+texlive-todonotes
+texlive-wrapfig

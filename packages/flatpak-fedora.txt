@@ -1,0 +1,2 @@
+ca.desrt.dconf-editor
+com.github.tchx84.Flatseal

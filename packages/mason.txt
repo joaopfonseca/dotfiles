@@ -1,0 +1,8 @@
+astro-language-server
+autotools-language-server
+flake8
+markdownlint
+markdown-toc
+python-lsp-server
+sphinx-lint
+stylua

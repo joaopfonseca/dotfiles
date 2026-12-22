@@ -1,0 +1,8 @@
+app.zen_browser.zen
+com.discordapp.Discord
+com.github.zocker_160.SyncThingy
+com.protonvpn.www
+dev.deedles.Trayscale
+net.zdechov.app.vCardStudio
+org.mozilla.thunderbird
+us.zoom.Zoom

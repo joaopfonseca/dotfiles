@@ -1,0 +1,9 @@
+{
+    "vim.useSystemClipboard": true,
+    "jupyter.askForKernelRestart": false,
+    "jupyter.widgetScriptSources": [
+        "jsdelivr.com",
+        "unpkg.com"
+    ],
+    "notebook.lineNumbers": "on"
+}

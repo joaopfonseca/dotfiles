@@ -151,3 +151,7 @@ then
 fi
 export PATH
 
+
+VSCODE_FLATPAK_ENV="$HOME/.var/app/com.visualstudio.code/bin/env"
+[ -f "$VSCODE_FLATPAK_ENV" ] && . "$VSCODE_FLATPAK_ENV"
+unset VSCODE_FLATPAK_ENV

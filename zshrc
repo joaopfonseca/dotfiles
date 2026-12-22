@@ -136,9 +136,10 @@ fi
 
 export PATH
 
-# opencode
-export PATH=/home/joaofonseca/.opencode/bin:$PATH
-
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+VSCODE_FLATPAK_ENV="$HOME/.var/app/com.visualstudio.code/bin/env"
+[ -f "$VSCODE_FLATPAK_ENV" ] && . "$VSCODE_FLATPAK_ENV"
+unset VSCODE_FLATPAK_ENV
